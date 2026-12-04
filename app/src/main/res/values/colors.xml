@@ -1,0 +1,20 @@
+<resources>
+    <color name="shelter_red">#B42332</color>
+    <color name="shelter_red_dark">#861B27</color>
+    <color name="warm_white">#F7F6F3</color>
+    <color name="pure_white">#FFFFFF</color>
+    <color name="ink">#20242A</color>
+    <color name="muted">#6C727A</color>
+    <color name="line">#E6E3DE</color>
+    <color name="amber">#A86408</color>
+    <color name="amber_pale">#FFF1D9</color>
+    <color name="green">#23734F</color>
+    <color name="green_pale">#E7F4EC</color>
+    <color name="blue">#315E89</color>
+    <color name="blue_pale">#EAF2FA</color>
+    <color name="red_soft">#FCEBEC</color>
+    <color name="neutral_soft">#F4F3F0</color>
+    <color name="amber_soft">#FFF4E0</color>
+    <color name="input_hint">#90949A</color>
+    <color name="input_border">#DEDBD5</color>
+</resources>

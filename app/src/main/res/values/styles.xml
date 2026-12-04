@@ -1,0 +1,14 @@
+<resources>
+    <style name="Theme.ShelterSync" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/shelter_red</item>
+        <item name="colorPrimaryVariant">@color/shelter_red_dark</item>
+        <item name="colorSecondary">#D49A3A</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">@color/pure_white</item>
+        <item name="android:navigationBarColor">@color/pure_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:windowBackground">@color/warm_white</item>
+    </style>
+</resources>

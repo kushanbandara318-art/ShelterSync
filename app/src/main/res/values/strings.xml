@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Shelter Sync</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_shelters">Shelters</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_reports">Reports</string>
+    <string name="open_shelter_details">Open shelter details</string>
+</resources>

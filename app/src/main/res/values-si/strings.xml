@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Shelter Sync</string>
+    <string name="nav_home">මුල් පිටුව</string>
+    <string name="nav_shelters">ආරක්ෂිත ස්ථාන</string>
+    <string name="nav_requests">උදව් ඉල්ලීම්</string>
+    <string name="nav_reports">වාර්තා</string>
+    <string name="open_shelter_details">මධ්‍යස්ථානයේ විස්තර විවෘත කරන්න</string>
+</resources>
